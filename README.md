@@ -20,9 +20,7 @@
 
 <br/>
 
-<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
-
-## `01 // PLAYER PROFILE`
+<img src="assets/door-profile.svg" width="100%" alt="01 // PLAYER PROFILE" />
 
 ```yaml
 player:
@@ -51,9 +49,7 @@ active_quests:
 
 <br/>
 
-<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
-
-## `02 // FLAGSHIP BUILDS`
+<img src="assets/door-projects.svg" width="100%" alt="02 // FLAGSHIP BUILDS" />
 
 > *Click any showcase card to open its repository, blueprint, or live deployment.*
 
@@ -105,9 +101,7 @@ active_quests:
 
 <br/>
 
-<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
-
-## `03 // INVENTORY & SKILL TREE`
+<img src="assets/door-skills.svg" width="100%" alt="03 // INVENTORY & SKILL TREE" />
 
 <div align="center">
 
@@ -164,9 +158,7 @@ graph TD
 
 <br/>
 
-<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
-
-## `04 // ADVANCEMENTS`
+<img src="assets/door-advancements.svg" width="100%" alt="04 // ADVANCEMENTS" />
 
 <div align="center">
   <img src="assets/minecraft-advancements.svg" width="100%" alt="Minecraft Style Advancements & Honors" />
@@ -174,9 +166,7 @@ graph TD
 
 <br/>
 
-<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
-
-## `05 // SERVER TELEMETRY & GRIND`
+<img src="assets/door-telemetry.svg" width="100%" alt="05 // SERVER TELEMETRY & GRIND" />
 
 <div align="center">
 
@@ -202,11 +192,9 @@ graph TD
 
 <br/>
 
-<img src="assets/hud-divider.svg" width="100%" alt="HUD Divider" />
+<img src="assets/door-uplink.svg" width="100%" alt="06 // UPLINK & CONNECT" />
 
 <div align="center">
-
-## `06 // UPLINK & CONNECT`
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-060913?style=for-the-badge&logo=linkedin&logoColor=00F0FF)](https://linkedin.com/in/harsh-singh-tomar-04aa08370)
 [![Email](https://img.shields.io/badge/EMAIL-ht3322@srmist.edu.in-060913?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:ht3322@srmist.edu.in)

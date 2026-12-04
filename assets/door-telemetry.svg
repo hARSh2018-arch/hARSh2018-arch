@@ -1,0 +1,50 @@
+<svg width="880" height="60" viewBox="0 0 880 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22C55E" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="gateClip">
+      <rect x="0" y="6" width="880" height="48" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#gateClip)">
+    <!-- Track & Energy Beam Behind Doors -->
+    <rect x="0" y="6" width="880" height="48" fill="#040711"/>
+    <line x1="20" y1="30" x2="860" y2="30" stroke="url(#beam)" stroke-width="2.2">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="1.6s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Revealed Section Heading Plaque -->
+    <g>
+      <animate attributeName="opacity" values="0.18;1;1;0.18" keyTimes="0;0.28;0.86;1" dur="7.5s" begin="1.6s" repeatCount="indefinite"/>
+      <rect x="243.0" y="12" width="394.0" height="36" rx="8" fill="#081124" stroke="#22C55E" stroke-width="1.4"/>
+      <circle cx="261.0" cy="30" r="4.5" fill="#38BDF8"/>
+      <text x="446" y="35" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14.5" font-weight="800" letter-spacing="1.4">
+        05 // SERVER TELEMETRY &amp; GRIND
+      </text>
+    </g>
+
+    <!-- Left Rolling Piston Door -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;-350,0;-350,0;0,0" keyTimes="0;0.28;0.86;1" dur="7.5s" begin="1.6s" repeatCount="indefinite"/>
+      <rect x="0" y="6" width="439" height="48" fill="#0B1324" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="424" y="11" width="11" height="9" rx="1" fill="#22C55E" fill-opacity="0.8"/>
+      <rect x="424" y="25.5" width="11" height="9" rx="1" fill="#38BDF8" fill-opacity="0.8"/>
+      <rect x="424" y="40" width="11" height="9" rx="1" fill="#22C55E" fill-opacity="0.8"/>
+      <line x1="24" y1="30" x2="408" y2="30" stroke="#1E3A5F" stroke-width="1.5" stroke-dasharray="6 6"/>
+    </g>
+
+    <!-- Right Rolling Piston Door -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;350,0;350,0;0,0" keyTimes="0;0.28;0.86;1" dur="7.5s" begin="1.6s" repeatCount="indefinite"/>
+      <rect x="441" y="6" width="439" height="48" fill="#0B1324" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="445" y="11" width="11" height="9" rx="1" fill="#22C55E" fill-opacity="0.8"/>
+      <rect x="445" y="25.5" width="11" height="9" rx="1" fill="#38BDF8" fill-opacity="0.8"/>
+      <rect x="445" y="40" width="11" height="9" rx="1" fill="#22C55E" fill-opacity="0.8"/>
+      <line x1="472" y1="30" x2="856" y2="30" stroke="#1E3A5F" stroke-width="1.5" stroke-dasharray="6 6"/>
+    </g>
+  </g>
+</svg>
