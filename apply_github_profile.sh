@@ -32,6 +32,7 @@ gh api -X PATCH /user \
   -f bio="B.Tech CSE '29 @ SRM IST (9.67 CGPA) · AI & Machine Learning · Quantum Computing · 3D Spatial Graphics · Quant & Cybersecurity" \
   -f company="SRM Institute of Science and Technology" \
   -f location="Chennai, India" \
+  -f blog="https://harsh2018-arch.github.io/DEV-FOLIO/" \
   -F hireable=true >/dev/null
 echo "  -> Updated name, bio, company, location, hireable."
 

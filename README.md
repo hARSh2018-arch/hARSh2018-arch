@@ -10,6 +10,7 @@
 
   <br/>
 
+  <a href="https://harsh2018-arch.github.io/DEV-FOLIO/"><img src="https://img.shields.io/badge/INTERACTIVE_PORTFOLIO-LIVE-22C55E?style=for-the-badge&logo=vercel&logoColor=040711" alt="Interactive Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=hARSh2018-arch&label=PROFILE+VIEWS&color=00F0FF&style=for-the-badge&labelColor=060913" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/hARSh2018-arch?label=FOLLOWERS&style=for-the-badge&color=22C55E&labelColor=060913" alt="Followers" />
   <a href="https://linkedin.com/in/harsh-singh-tomar-04aa08370"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-060913?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" /></a>
@@ -198,6 +199,7 @@ graph TD
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-22C55E?style=for-the-badge&logo=vercel&logoColor=040711)](https://harsh2018-arch.github.io/DEV-FOLIO/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-060913?style=for-the-badge&logo=linkedin&logoColor=00F0FF)](https://linkedin.com/in/harsh-singh-tomar-04aa08370)
 [![Email](https://img.shields.io/badge/EMAIL-ht3322@srmist.edu.in-060913?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:ht3322@srmist.edu.in)
 [![GitHub](https://img.shields.io/badge/GITHUB-hARSh2018--arch-060913?style=for-the-badge&logo=github&logoColor=818CF8)](https://github.com/hARSh2018-arch)
