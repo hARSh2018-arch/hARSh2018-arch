@@ -70,7 +70,7 @@
   <!-- Header Right -->
   <g transform="translate(742, 24)">
     <text x="0" y="0" class="stats-primary">58 submissions in the last year</text>
-    <text x="0" y="13" class="stats-secondary">Active: 7d · Solved: 40 · Badges: 4</text>
+    <text x="0" y="13" class="stats-secondary">Active: 7d · Solved: 41 · Badges: 4</text>
   </g>
   <!-- Month Labels -->
   <g class="label-text">
