@@ -20,7 +20,10 @@
 
 <br/>
 
-<img src="assets/door-profile.svg" width="100%" alt="01 // PLAYER PROFILE" />
+<details open>
+<summary><img src="assets/door-profile.svg" width="96%" alt="01 // PLAYER PROFILE" /></summary>
+
+<br/>
 
 ```yaml
 player:
@@ -49,7 +52,14 @@ active_quests:
 
 <br/>
 
-<img src="assets/door-projects.svg" width="100%" alt="02 // FLAGSHIP BUILDS" />
+</details>
+
+<br/>
+
+<details open>
+<summary><img src="assets/door-projects.svg" width="96%" alt="02 // FLAGSHIP BUILDS" /></summary>
+
+<br/>
 
 > *Click any showcase card to open its repository, blueprint, or live deployment.*
 
@@ -86,7 +96,7 @@ active_quests:
 <br/>
 
 <details>
-<summary><b>🚪 [ CLICK TO OPEN THE REDSTONE VAULT ] — More Shipped Apps &amp; R&amp;D Prototypes</b></summary>
+<summary><b>🚪 [ OPEN THE REDSTONE VAULT ] — More Shipped Apps &amp; R&amp;D Prototypes</b></summary>
 
 <br/>
 
@@ -101,7 +111,14 @@ active_quests:
 
 <br/>
 
-<img src="assets/door-skills.svg" width="100%" alt="03 // INVENTORY & SKILL TREE" />
+</details>
+
+<br/>
+
+<details>
+<summary><img src="assets/door-skills.svg" width="96%" alt="03 // INVENTORY & SKILL TREE" /></summary>
+
+<br/>
 
 <div align="center">
 
@@ -119,9 +136,6 @@ active_quests:
 | **Quantum Computing** | `Qiskit` · Quantum Circuits · State Histograms · 3D Bloch Sphere Simulation |
 | **3D Graphics & Web** | `Three.js` · `WebGL` · `BufferGeometry` · `NetCDF` · `React` · `Next.js` · `FastAPI` |
 | **Languages & Infra** | `Python` · `C++` · `TypeScript` · `JavaScript` · `Java` · `C` · `SQL` · `PostgreSQL` · `Docker` · `Linux` |
-
-<details>
-<summary><b>🗺️ [ CLICK TO OPEN DOMAIN MAP ] — Interactive Architecture Blueprint</b></summary>
 
 <br/>
 
@@ -154,11 +168,16 @@ graph TD
     classDef qsec fill:#0B1324,stroke:#22C55E,stroke-width:2px,color:#4ADE80;
 ```
 
+<br/>
+
 </details>
 
 <br/>
 
-<img src="assets/door-advancements.svg" width="100%" alt="04 // ADVANCEMENTS" />
+<details>
+<summary><img src="assets/door-advancements.svg" width="96%" alt="04 // ADVANCEMENTS" /></summary>
+
+<br/>
 
 <div align="center">
   <img src="assets/minecraft-advancements.svg" width="100%" alt="Minecraft Style Advancements & Honors" />
@@ -166,7 +185,14 @@ graph TD
 
 <br/>
 
-<img src="assets/door-telemetry.svg" width="100%" alt="05 // SERVER TELEMETRY & GRIND" />
+</details>
+
+<br/>
+
+<details>
+<summary><img src="assets/door-telemetry.svg" width="96%" alt="05 // SERVER TELEMETRY & GRIND" /></summary>
+
+<br/>
 
 <div align="center">
 
@@ -192,9 +218,15 @@ graph TD
 
 <br/>
 
+</details>
+
+<br/>
+
 <img src="assets/door-uplink.svg" width="100%" alt="06 // UPLINK & CONNECT" />
 
 <div align="center">
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-060913?style=for-the-badge&logo=linkedin&logoColor=00F0FF)](https://linkedin.com/in/harsh-singh-tomar-04aa08370)
 [![Email](https://img.shields.io/badge/EMAIL-ht3322@srmist.edu.in-060913?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:ht3322@srmist.edu.in)
