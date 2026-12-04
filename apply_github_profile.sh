@@ -29,7 +29,7 @@ fi
 echo "[1/4] Updating GitHub profile metadata..."
 gh api -X PATCH /user \
   -f name="Harsh Singh Tomar" \
-  -f bio="CSE '29 @ SRM IST (9.67 CGPA) · AI/ML Systems, Quantum Simulation, 3D WebGL Engines & Quant/Security" \
+  -f bio="B.Tech CSE '29 @ SRM IST (9.67 CGPA) · AI & Machine Learning · Quantum Computing · 3D Spatial Graphics · Quant & Cybersecurity" \
   -f company="SRM Institute of Science and Technology" \
   -f location="Chennai, India" \
   -F hireable=true >/dev/null

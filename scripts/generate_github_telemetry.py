@@ -131,10 +131,10 @@ def render_svg(stats: dict) -> str:
         )
 
     focus_domains = [
-        ("AI / ML & ONNX", 94, "#00F0FF"),
-        ("QUANTUM SIMULATION", 88, "#38BDF8"),
-        ("3D WEBGL & SPATIAL", 90, "#818CF8"),
-        ("QUANT & SECURITY", 84, "#A855F7"),
+        ("AI & MACHINE LEARNING", 94, "#00F0FF"),
+        ("QUANTUM COMPUTING", 88, "#38BDF8"),
+        ("3D GRAPHICS & VISION", 90, "#818CF8"),
+        ("QUANT & CYBERSECURITY", 84, "#A855F7"),
     ]
     focus_rows: List[str] = []
     for idx, (label, score, color) in enumerate(focus_domains):
