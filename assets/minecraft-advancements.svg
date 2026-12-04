@@ -1,0 +1,97 @@
+<svg width="880" height="220" viewBox="0 0 880 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="advBg" x1="0" y1="0" x2="880" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="218" rx="14" fill="url(#advBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Card 1: Ideal Student Award (Golden Apple Pixel Icon) -->
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="410" height="82" rx="10" fill="#0B1324" stroke="#F59E0B" stroke-width="1.4"/>
+    <rect x="14" y="17" width="48" height="48" rx="8" fill="#1C1917" stroke="#F59E0B" stroke-width="1.2"/>
+    <!-- Pixel Trophy / Golden Apple -->
+    <rect x="34" y="23" width="8" height="6" fill="#22C55E"/>
+    <rect x="26" y="29" width="24" height="6" fill="#FACC15"/>
+    <rect x="24" y="35" width="28" height="14" fill="#EAB308"/>
+    <rect x="28" y="35" width="6" height="6" fill="#FEF08A"/>
+    <rect x="28" y="49" width="20" height="6" fill="#CA8A04"/>
+
+    <text x="76" y="27" fill="#FACC15" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="800" letter-spacing="0.8">
+      ADVANCEMENT MADE! · SRM IST
+    </text>
+    <text x="76" y="48" fill="#F8FAFC" font-family="'SF Pro Display', 'Segoe UI', sans-serif" font-size="16" font-weight="800">
+      Ideal Student Award
+    </text>
+    <text x="76" y="68" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13">
+      Top 1% Academic Standing · CGPA 9.67 / 10.0
+    </text>
+  </g>
+
+  <!-- Card 2: Semiconductor Physics 1st Place (Redstone Torch Pixel Icon) -->
+  <g transform="translate(450, 20)">
+    <rect x="0" y="0" width="410" height="82" rx="10" fill="#0B1324" stroke="#00F0FF" stroke-width="1.4"/>
+    <rect x="14" y="17" width="48" height="48" rx="8" fill="#0F172A" stroke="#00F0FF" stroke-width="1.2"/>
+    <!-- Pixel Redstone / Circuit Torch -->
+    <rect x="32" y="24" width="12" height="12" fill="#EF4444"/>
+    <rect x="35" y="27" width="6" height="6" fill="#FCA5A5"/>
+    <rect x="35" y="36" width="6" height="22" fill="#92400E"/>
+
+    <text x="76" y="27" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="800" letter-spacing="0.8">
+      ADVANCEMENT MADE! · SRM IST
+    </text>
+    <text x="76" y="48" fill="#F8FAFC" font-family="'SF Pro Display', 'Segoe UI', sans-serif" font-size="16" font-weight="800">
+      1st Place — Semiconductor Physics
+    </text>
+    <text x="76" y="68" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13">
+      Automated smart traffic controller w/ optical feedback
+    </text>
+  </g>
+
+  <!-- Card 3: International Robotics (Maharishi Vidhya Mandir School) -->
+  <g transform="translate(20, 118)">
+    <rect x="0" y="0" width="410" height="82" rx="10" fill="#0B1324" stroke="#22C55E" stroke-width="1.4"/>
+    <rect x="14" y="17" width="48" height="48" rx="8" fill="#052E16" stroke="#22C55E" stroke-width="1.2"/>
+    <!-- Pixel Robot / Golem Head -->
+    <rect x="26" y="25" width="24" height="28" fill="#CBD5E1"/>
+    <rect x="30" y="33" width="5" height="5" fill="#EF4444"/>
+    <rect x="41" y="33" width="5" height="5" fill="#EF4444"/>
+    <rect x="35" y="41" width="6" height="9" fill="#64748B"/>
+
+    <text x="76" y="27" fill="#4ADE80" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="800" letter-spacing="0.8">
+      ADVANCEMENT MADE! · SCHOOL
+    </text>
+    <text x="76" y="48" fill="#F8FAFC" font-family="'SF Pro Display', 'Segoe UI', sans-serif" font-size="16" font-weight="800">
+      International Robotics Competition
+    </text>
+    <text x="76" y="68" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13">
+      Represented Maharishi Vidhya Mandir School
+    </text>
+  </g>
+
+  <!-- Card 4: Adobe University Hackathon (Pixel Diamond Sword) -->
+  <g transform="translate(450, 118)">
+    <rect x="0" y="0" width="410" height="82" rx="10" fill="#0B1324" stroke="#A855F7" stroke-width="1.4"/>
+    <rect x="14" y="17" width="48" height="48" rx="8" fill="#1E1B4B" stroke="#A855F7" stroke-width="1.2"/>
+    <!-- Pixel Diamond Sword -->
+    <rect x="44" y="25" width="6" height="6" fill="#22D3EE"/>
+    <rect x="39" y="30" width="6" height="6" fill="#06B6D4"/>
+    <rect x="34" y="35" width="6" height="6" fill="#22D3EE"/>
+    <rect x="29" y="40" width="6" height="6" fill="#06B6D4"/>
+    <rect x="25" y="40" width="4" height="4" fill="#A855F7"/>
+    <rect x="35" y="46" width="4" height="4" fill="#A855F7"/>
+    <rect x="24" y="49" width="6" height="6" fill="#92400E"/>
+
+    <text x="76" y="27" fill="#D8B4FE" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="800" letter-spacing="0.8">
+      CHALLENGE COMPLETE! · 2026
+    </text>
+    <text x="76" y="48" fill="#F8FAFC" font-family="'SF Pro Display', 'Segoe UI', sans-serif" font-size="16" font-weight="800">
+      Adobe University Hackathon
+    </text>
+    <text x="76" y="68" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13">
+      Round 2 · Algorithmic &amp; System Architecture
+    </text>
+  </g>
+</svg>

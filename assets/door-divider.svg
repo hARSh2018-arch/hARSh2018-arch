@@ -1,0 +1,52 @@
+<svg width="880" height="52" viewBox="0 0 880 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="gateClip">
+      <rect x="0" y="6" width="880" height="40" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#gateClip)">
+    <!-- Energy Track Underneath -->
+    <rect x="0" y="6" width="880" height="40" fill="#040711"/>
+    <line x1="20" y1="26" x2="860" y2="26" stroke="url(#beamGrad)" stroke-width="2">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Left Rolling Piston Door -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;-310,0;-310,0;0,0" keyTimes="0;0.35;0.85;1" dur="7s" repeatCount="indefinite"/>
+      <rect x="0" y="6" width="438" height="40" fill="#0B1324" stroke="#1E293B" stroke-width="1.2"/>
+      <!-- Pixel Piston Teeth -->
+      <rect x="424" y="10" width="10" height="8" fill="#00F0FF" fill-opacity="0.7"/>
+      <rect x="424" y="22" width="10" height="8" fill="#22C55E" fill-opacity="0.7"/>
+      <rect x="424" y="34" width="10" height="8" fill="#00F0FF" fill-opacity="0.7"/>
+      <line x1="24" y1="26" x2="408" y2="26" stroke="#1E3A5F" stroke-width="1.5" stroke-dasharray="6 6"/>
+    </g>
+
+    <!-- Right Rolling Piston Door -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;310,0;310,0;0,0" keyTimes="0;0.35;0.85;1" dur="7s" repeatCount="indefinite"/>
+      <rect x="442" y="6" width="438" height="40" fill="#0B1324" stroke="#1E293B" stroke-width="1.2"/>
+      <!-- Pixel Piston Teeth -->
+      <rect x="446" y="10" width="10" height="8" fill="#00F0FF" fill-opacity="0.7"/>
+      <rect x="446" y="22" width="10" height="8" fill="#22C55E" fill-opacity="0.7"/>
+      <rect x="446" y="34" width="10" height="8" fill="#00F0FF" fill-opacity="0.7"/>
+      <line x1="472" y1="26" x2="856" y2="26" stroke="#1E3A5F" stroke-width="1.5" stroke-dasharray="6 6"/>
+    </g>
+
+    <!-- Revealed Center Portal Core -->
+    <g>
+      <animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.35;0.85;1" dur="7s" repeatCount="indefinite"/>
+      <rect x="330" y="12" width="220" height="28" rx="6" fill="#060D1E" stroke="#00F0FF" stroke-width="1.2"/>
+      <circle cx="348" cy="26" r="4" fill="#22C55E"/>
+      <text x="446" y="30" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.4">
+        SECTOR UNLOCKED
+      </text>
+    </g>
+  </g>
+</svg>

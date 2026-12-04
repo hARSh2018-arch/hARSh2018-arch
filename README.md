@@ -1,225 +1,135 @@
 <div align="center">
 
-  <img src="assets/hero-banner.svg" width="100%" alt="Harsh Singh Tomar — Cyber HUD Hero Banner" />
+  <img src="assets/hero-banner.svg" width="100%" alt="Harsh Singh Tomar — Cyber & Minecraft HUD Hero Banner" />
 
   <br/>
 
   <a href="https://github.com/hARSh2018-arch">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1100&color=00F0FF&center=true&vCenter=true&width=760&height=50&lines=B.Tech+CSE+%40+SRM+IST+%7C+CGPA+9.67+%2F+10;AI+%26+Machine+Learning+%C2%B7+Quantum+Computing;3D+Spatial+Graphics+%C2%B7+Quant+%26+Cybersecurity;Engineering+low-latency+%26+high-throughput+systems" alt="Typing Intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1100&color=00F0FF&center=true&vCenter=true&width=780&height=52&lines=B.Tech+CSE+%40+SRM+IST+%7C+CGPA+9.67+%2F+10;AI+%26+Machine+Learning+%C2%B7+Quantum+Computing;3D+Spatial+Graphics+%C2%B7+Quant+%26+Cybersecurity;Mining+diamonds+in+code+%26+low-latency+systems" alt="Typing Intro" />
   </a>
 
   <br/>
 
   <img src="https://komarev.com/ghpvc/?username=hARSh2018-arch&label=PROFILE+VIEWS&color=00F0FF&style=for-the-badge&labelColor=060913" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/hARSh2018-arch?label=FOLLOWERS&style=for-the-badge&color=6366F1&labelColor=060913" alt="Followers" />
-  <img src="https://img.shields.io/badge/SRM_IST-CSE_'29_·_9.67_CGPA-060913?style=for-the-badge&labelColor=060913&color=38BDF8" alt="SRM IST CSE 9.67 CGPA" />
-  <img src="https://img.shields.io/badge/IDEAL_STUDENT-TOP_1%25-060913?style=for-the-badge&labelColor=060913&color=A855F7" alt="Ideal Student Award" />
+  <img src="https://img.shields.io/github/followers/hARSh2018-arch?label=FOLLOWERS&style=for-the-badge&color=22C55E&labelColor=060913" alt="Followers" />
   <a href="https://linkedin.com/in/harsh-singh-tomar-04aa08370"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-060913?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" /></a>
   <a href="mailto:ht3322@srmist.edu.in"><img src="https://img.shields.io/badge/EMAIL-UPLINK-060913?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <a href="https://leetcode.com/u/harshsinghtomar/"><img src="https://img.shields.io/badge/LEETCODE-PROFILE-060913?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
 
 </div>
 
 <br/>
 
-<img src="assets/hud-divider.svg" width="100%" alt="HUD Divider" />
+<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
 
-<div align="center">
-
-## ◢◤ `01 // SYSTEM OVERVIEW` ◥◣
-
-</div>
-
-<table>
-<tr>
-<td width="52%" valign="top">
+## `01 // PLAYER PROFILE`
 
 ```yaml
-harsh_singh_tomar:
-  institution: "SRM Institute of Science & Technology"
-  program: "B.Tech CSE (2025 - 2029)"
-  cgpa: "9.67 / 10.0 (Top 1%)"
-  school: "Maharishi Vidhya Mandir School"
-  location: "Chennai, India"
-  core_domains:
-    - "AI & Machine Learning"
-    - "Quantum Computing"
-    - "3D Spatial Graphics & Vision"
-    - "Quantitative Finance & Cybersecurity"
-  currently_building:
-    - "Low-Latency ML Inference & Quant Systems"
-    - "Quantum Signal & State Platforms"
-    - "4D Scientific WebGL Pipelines"
-  motto: "Engineer for speed, precision, and scale."
+player:
+  name: "Harsh Singh Tomar"
+  handle: "hARSh2018-arch"
+  guild: "SRM Institute of Science and Technology, Kattankulathur"
+  class: "B.Tech CSE (2025 - 2029) · CGPA 9.67 / 10.0 (Top 1%)"
+  school_alma_mater: "Maharishi Vidhya Mandir School"
+  spawn_point: "Chennai, India"
+
+core_domains:
+  - "AI & Machine Learning"
+  - "Quantum Computing"
+  - "3D Spatial Graphics & Vision"
+  - "Quantitative Finance & Cybersecurity"
+
+active_quests:
+  - "Low-Latency ML Inference & Race Strategy Engines"
+  - "Quantum Signal Intelligence & RF Visualizers"
+  - "4D Scientific WebGL Ocean Pipelines"
 ```
 
-</td>
-<td width="48%" valign="middle" align="center">
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hARSh2018-arch&background=060913&border=1E293B&stroke=1E293B&ring=00F0FF&fire=22C55E&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00F0FF&sideLabels=94A3B8&dates=64748B&border_radius=12" width="72%" alt="GitHub Streak Stats" />
+</div>
 
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=hARSh2018-arch&background=060913&border=1E293B&stroke=1E293B&ring=00F0FF&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00F0FF&sideLabels=94A3B8&dates=64748B&border_radius=12" alt="GitHub Streak Stats" />
+<br/>
 
-</td>
-</tr>
-</table>
+<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
 
-<img src="assets/hud-divider.svg" width="100%" alt="HUD Divider" />
+## `02 // FLAGSHIP BUILDS`
+
+> *Click any showcase card to open its repository, blueprint, or live deployment.*
 
 <div align="center">
 
-## ◢◤ `02 // FEATURED BUILDS` ◥◣
-
-<em>Flagship engineering systems across <b>AI / ML</b>, <b>Quantum Computing</b>, <b>3D Spatial Graphics</b>, and <b>Full-Stack Systems</b>.</em>
+<a href="https://github.com/hARSh2018-arch/Quantum-Signal-Intelligence-Lab">
+  <img src="assets/project-quantum.svg" width="100%" alt="Quantum Signal Intelligence Lab" />
+</a>
 
 <br/><br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+<a href="https://github.com/The-Dream-Team-In/OceanNet">
+  <img src="assets/project-oceanvision.svg" width="100%" alt="OceanVision SIH26067" />
+</a>
 
-### ◈ Quantum Signal Intelligence Lab
-Interactive **Quantum Computing & RF** workbench modeling homodyne/heterodyne demodulation, LO drift, FFT spectra, **Qiskit** state histograms via FastAPI, and live **3D IQ constellations**.
+<br/><br/>
 
-<img src="https://img.shields.io/badge/Python-0B1120?style=flat-square&logo=python&logoColor=00F0FF" alt="Python" />
-<img src="https://img.shields.io/badge/Qiskit-0B1120?style=flat-square&logo=qiskit&logoColor=818CF8" alt="Qiskit" />
-<img src="https://img.shields.io/badge/FastAPI-0B1120?style=flat-square&logo=fastapi&logoColor=00F0FF" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Three.js-0B1120?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="Three.js" />
-<img src="https://img.shields.io/badge/Next.js-0B1120?style=flat-square&logo=nextdotjs&logoColor=F8FAFC" alt="Next.js" />
-<br/>
-<img src="https://img.shields.io/badge/%E2%9A%9B_Quantum_Computing-00F0FF?style=flat-square&labelColor=0B1120" alt="Quantum Computing" />
-<img src="https://img.shields.io/badge/%E2%97%8F_Active_Build-10B981?style=flat-square&labelColor=0B1120" alt="Active Build" />
-<br/>
-<a href="https://github.com/hARSh2018-arch/Quantum-Signal-Intelligence-Lab"><img src="https://img.shields.io/badge/View_Repo-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="View Repo" /></a>
+<img src="assets/project-apex.svg" width="100%" alt="APEX AI Race Strategy Engine" />
 
-    </td>
-    <td width="50%" valign="top">
+<br/><br/>
 
-### ◈ OceanVision (SIH26067)
-High-throughput **4D WebGL spatial engine** rendering spatiotemporal ocean tensors (`Time × Depth × Lat × Lon`) at **60 FPS** with dual mesh/point-cloud modes, Argo telemetry & `.OBJ` export.
+<a href="https://qrforge-liard.vercel.app">
+  <img src="assets/project-qrforge.svg" width="100%" alt="QRForge Production QR Studio" />
+</a>
 
-<img src="https://img.shields.io/badge/Three.js-0B1120?style=flat-square&logo=threedotjs&logoColor=00F0FF" alt="Three.js" />
-<img src="https://img.shields.io/badge/WebGL-0B1120?style=flat-square&logo=webgl&logoColor=818CF8" alt="WebGL" />
-<img src="https://img.shields.io/badge/Python-0B1120?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
-<img src="https://img.shields.io/badge/NumPy-0B1120?style=flat-square&logo=numpy&logoColor=00F0FF" alt="NumPy" />
-<br/>
-<img src="https://img.shields.io/badge/%F0%9F%8C%8A_SIH26067_%C2%B7_INCOIS-38BDF8?style=flat-square&labelColor=0B1120" alt="SIH26067" />
-<img src="https://img.shields.io/badge/%E2%9A%A1_60_FPS_Zero--GC-A855F7?style=flat-square&labelColor=0B1120" alt="60 FPS" />
-<br/>
-<a href="https://github.com/The-Dream-Team-In/OceanNet"><img src="https://img.shields.io/badge/SIH_Blueprint-1E293B?style=for-the-badge&logo=github&logoColor=00F0FF" alt="SIH Blueprint" /></a>
+<br/><br/>
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### ◈ APEX AI — Race Strategy Engine
-Real-time **F1 predictive AI / ML engine** modeling tyre degradation, pit windows & safety-car probabilities. Benchmarked **19 ML models** and exported to ONNX Runtime for sub-second inference.
-
-<img src="https://img.shields.io/badge/PyTorch-0B1120?style=flat-square&logo=pytorch&logoColor=00F0FF" alt="PyTorch" />
-<img src="https://img.shields.io/badge/XGBoost-0B1120?style=flat-square&logo=python&logoColor=38BDF8" alt="XGBoost" />
-<img src="https://img.shields.io/badge/ONNX-0B1120?style=flat-square&logo=onnx&logoColor=818CF8" alt="ONNX" />
-<img src="https://img.shields.io/badge/FastAPI-0B1120?style=flat-square&logo=fastapi&logoColor=00F0FF" alt="FastAPI" />
-<img src="https://img.shields.io/badge/React-0B1120?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
-<br/>
-<img src="https://img.shields.io/badge/%F0%9F%8F%8E_19_Models_Benchmarked-00F0FF?style=flat-square&labelColor=0B1120" alt="19 Models" />
-<img src="https://img.shields.io/badge/%E2%9A%A1_Sub--Second_Inference-F59E0B?style=flat-square&labelColor=0B1120" alt="Sub-Second Inference" />
-<br/>
-<img src="https://img.shields.io/badge/AI_%2F_ML_Telemetry-1E293B?style=for-the-badge&logo=pytorch&logoColor=00F0FF" alt="AI ML Telemetry" />
-
-    </td>
-    <td width="50%" valign="top">
-
-### ◈ QRForge — QR Code Studio
-Production **TypeScript & React 19** QR designer built for GDG on Campus SRM — featuring live previews, WCAG contrast auditing, custom logo watermarking, and high-res SVG/PNG export.
-
-<img src="https://img.shields.io/badge/TypeScript-0B1120?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React_19-0B1120?style=flat-square&logo=react&logoColor=00F0FF" alt="React 19" />
-<img src="https://img.shields.io/badge/Vite-0B1120?style=flat-square&logo=vite&logoColor=818CF8" alt="Vite" />
-<br/>
-<img src="https://img.shields.io/badge/%E2%9A%A1_Production_App-38BDF8?style=flat-square&labelColor=0B1120" alt="Production App" />
-<img src="https://img.shields.io/badge/%E2%97%8F_Deployed-10B981?style=flat-square&labelColor=0B1120" alt="Deployed" />
-<br/>
-<a href="https://github.com/hARSh2018-arch/qrforge"><img src="https://img.shields.io/badge/View_Repo-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="View Repo" /></a>
-<a href="https://qrforge-liard.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-00F0FF?style=for-the-badge&logo=vercel&logoColor=060913" alt="Live Demo" /></a>
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### ◈ Acaentia — Academic Cockpit
-Full-stack academic SaaS cockpit with **Next.js 14**, Framer Motion, Chart.js, Express REST API, JWT authentication, and **PostgreSQL** for GPA tracking and target grade prediction.
-
-<img src="https://img.shields.io/badge/Next.js_14-0B1120?style=flat-square&logo=nextdotjs&logoColor=F8FAFC" alt="Next.js 14" />
-<img src="https://img.shields.io/badge/Express-0B1120?style=flat-square&logo=express&logoColor=00F0FF" alt="Express" />
-<img src="https://img.shields.io/badge/PostgreSQL-0B1120?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Tailwind-0B1120?style=flat-square&logo=tailwindcss&logoColor=00F0FF" alt="Tailwind" />
-<br/>
-<img src="https://img.shields.io/badge/%F0%9F%8E%93_Full--Stack_SaaS-818CF8?style=flat-square&labelColor=0B1120" alt="Full Stack SaaS" />
-<img src="https://img.shields.io/badge/%E2%97%8F_Shipped-10B981?style=flat-square&labelColor=0B1120" alt="Shipped" />
-<br/>
-<a href="https://github.com/hARSh2018-arch/Acaentia"><img src="https://img.shields.io/badge/View_Repo-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="View Repo" /></a>
-
-    </td>
-    <td width="50%" valign="top">
-
-### ◈ TWIN-AI — Computer Vision & Tracking
-Real-time **computer vision** hand-tracking & spatial landmark pipeline built in Python and OpenCV for low-latency gesture recognition and interactive control experiments.
-
-<img src="https://img.shields.io/badge/Python-0B1120?style=flat-square&logo=python&logoColor=00F0FF" alt="Python" />
-<img src="https://img.shields.io/badge/OpenCV-0B1120?style=flat-square&logo=opencv&logoColor=38BDF8" alt="OpenCV" />
-<img src="https://img.shields.io/badge/Computer_Vision-0B1120?style=flat-square&logoColor=818CF8" alt="Computer Vision" />
-<br/>
-<img src="https://img.shields.io/badge/%F0%9F%91%81_Real--Time_CV-00F0FF?style=flat-square&labelColor=0B1120" alt="Real Time CV" />
-<img src="https://img.shields.io/badge/%E2%97%8F_Prototype-38BDF8?style=flat-square&labelColor=0B1120" alt="Prototype" />
-<br/>
-<a href="https://github.com/hARSh2018-arch/TWIN-AI-"><img src="https://img.shields.io/badge/View_Repo-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="View Repo" /></a>
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### ◈ KISAAN — Applied ML Agri Platform
-Bilingual **applied machine learning** platform delivering multi-variable soil classification, localized weather insights, and symbol-driven crop recommendations for farmers.
-
-<img src="https://img.shields.io/badge/Python-0B1120?style=flat-square&logo=python&logoColor=00F0FF" alt="Python" />
-<img src="https://img.shields.io/badge/Scikit--Learn-0B1120?style=flat-square&logo=scikitlearn&logoColor=38BDF8" alt="Scikit-Learn" />
-<img src="https://img.shields.io/badge/Applied_ML-0B1120?style=flat-square&logoColor=A855F7" alt="Applied ML" />
-<br/>
-<img src="https://img.shields.io/badge/%F0%9F%8C%BE_AgriTech_ML-00F0FF?style=flat-square&labelColor=0B1120" alt="AgriTech ML" />
-<img src="https://img.shields.io/badge/%E2%97%8F_Concept_%26_Spec-818CF8?style=flat-square&labelColor=0B1120" alt="Concept" />
-<br/>
-<a href="https://github.com/hARSh2018-arch/KISAAN"><img src="https://img.shields.io/badge/View_Repo-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="View Repo" /></a>
-
-    </td>
-    <td width="50%" valign="top">
-
-### ◈ Quant & Security R&D Lab
-Upcoming architectures in **Quantitative Finance** (**AQEE** — L2 order-book Market Toxicity execution), **Threat-Reactive Auth** (**SentinelCore**), and **3D Bloch Sphere** qubit visualization.
-
-<img src="https://img.shields.io/badge/Quant_Execution-0B1120?style=flat-square&logoColor=818CF8" alt="Quant Execution" />
-<img src="https://img.shields.io/badge/Cryptography-0B1120?style=flat-square&logo=letsencrypt&logoColor=38BDF8" alt="Cryptography" />
-<img src="https://img.shields.io/badge/Bloch_Sphere-0B1120?style=flat-square&logo=qiskit&logoColor=00F0FF" alt="Bloch Sphere" />
-<br/>
-<img src="https://img.shields.io/badge/%F0%9F%94%AC_R%26D_Architecture-A855F7?style=flat-square&labelColor=0B1120" alt="R&D" />
-<img src="https://img.shields.io/badge/%E2%97%8B_In_Development-F59E0B?style=flat-square&labelColor=0B1120" alt="In Development" />
-<br/>
-<a href="https://github.com/hARSh2018-arch?tab=repositories"><img src="https://img.shields.io/badge/Browse_All_Repos_%E2%86%92-060913?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Browse All Repos" /></a>
-
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/hARSh2018-arch/qrforge"><img src="https://img.shields.io/badge/QRForge_Source-060913?style=for-the-badge&logo=github&logoColor=00F0FF" alt="QRForge Repo" /></a>
+<a href="https://qrforge-liard.vercel.app"><img src="https://img.shields.io/badge/QRForge_Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=040711" alt="QRForge Live" /></a>
+<a href="https://github.com/hARSh2018-arch?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories_%E2%86%92-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="All Repos" /></a>
 
 </div>
 
 <br/>
 
-<img src="assets/hud-divider.svg" width="100%" alt="HUD Divider" />
+<details>
+<summary><b>🚪 [ CLICK TO OPEN THE REDSTONE VAULT ] — More Shipped Apps &amp; R&amp;D Prototypes</b></summary>
+
+<br/>
+
+| Project | Domain | Summary | Link |
+| :--- | :--- | :--- | :---: |
+| **Acaentia** | `Full-Stack SaaS` | Academic cockpit built with Next.js 14, Express, JWT auth & PostgreSQL for GPA and attendance tracking | [Repo](https://github.com/hARSh2018-arch/Acaentia) |
+| **TWIN-AI** | `Computer Vision` | Real-time hand-tracking & spatial landmark recognition prototype in Python & OpenCV | [Repo](https://github.com/hARSh2018-arch/TWIN-AI-) |
+| **KISAAN** | `Applied ML` | Bilingual soil classification, weather insights & crop recommendation concept for farmers | [Repo](https://github.com/hARSh2018-arch/KISAAN) |
+| **AQEE & SentinelCore** | `Quant & Security` | R&D concepts for threat-reactive L2 order-book execution and adaptive cryptographic auth | `R&D` |
+
+</details>
+
+<br/>
+
+<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
+
+## `03 // INVENTORY & SKILL TREE`
 
 <div align="center">
 
-## ◢◤ `03 // DOMAIN ARCHITECTURE` ◥◣
+  <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,java,c,react,nextjs&theme=dark" alt="Languages and Frontend" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,pytorch,sklearn,opencv,threejs,docker,linux,git&theme=dark" alt="AI Graphics and Infra" />
 
 </div>
+
+<br/>
+
+| Domain | Enchanted Gear & Stack |
+| :--- | :--- |
+| **AI & Machine Learning** | `PyTorch` · `ONNX Runtime` · `XGBoost` · `Scikit-Learn` · `OpenCV` · `NumPy` · `SciPy` · `Pandas` |
+| **Quantum Computing** | `Qiskit` · Quantum Circuits · State Histograms · 3D Bloch Sphere Simulation |
+| **3D Graphics & Web** | `Three.js` · `WebGL` · `BufferGeometry` · `NetCDF` · `React` · `Next.js` · `FastAPI` |
+| **Languages & Infra** | `Python` · `C++` · `TypeScript` · `JavaScript` · `Java` · `C` · `SQL` · `PostgreSQL` · `Docker` · `Linux` |
+
+<details>
+<summary><b>🗺️ [ CLICK TO OPEN DOMAIN MAP ] — Interactive Architecture Blueprint</b></summary>
+
+<br/>
 
 ```mermaid
 graph TD
@@ -247,53 +157,34 @@ graph TD
     classDef aiml fill:#0B1324,stroke:#00F0FF,stroke-width:2px,color:#00F0FF;
     classDef quantum fill:#0B1324,stroke:#818CF8,stroke-width:2px,color:#A5B4FC;
     classDef gfx fill:#0B1324,stroke:#38BDF8,stroke-width:2px,color:#38BDF8;
-    classDef qsec fill:#0B1324,stroke:#A855F7,stroke-width:2px,color:#D8B4FE;
+    classDef qsec fill:#0B1324,stroke:#22C55E,stroke-width:2px,color:#4ADE80;
 ```
 
-<img src="assets/hud-divider.svg" width="100%" alt="HUD Divider" />
+</details>
+
+<br/>
+
+<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
+
+## `04 // ADVANCEMENTS`
 
 <div align="center">
-
-## ◢◤ `04 // TECH STACK` ◥◣
-
-  <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,java,c,react,nextjs,fastapi,pytorch,sklearn,opencv,threejs,docker,linux,git&theme=dark" alt="Tech Stack Icons" />
-
-  <br/><br/>
-
-  <table>
-    <tr>
-      <td align="center"><b>◈ AI &amp; Machine Learning</b></td>
-      <td>PyTorch · ONNX Runtime · XGBoost · Scikit-Learn · OpenCV · NumPy · SciPy · Pandas</td>
-    </tr>
-    <tr>
-      <td align="center"><b>◈ Quantum Computing</b></td>
-      <td>Qiskit · Quantum Circuits · State Histograms · 3D Bloch Sphere Simulation</td>
-    </tr>
-    <tr>
-      <td align="center"><b>◈ 3D Graphics &amp; Web</b></td>
-      <td>Three.js · WebGL · BufferGeometry · NetCDF Tensors · React · Next.js · FastAPI</td>
-    </tr>
-    <tr>
-      <td align="center"><b>◈ Languages &amp; Infra</b></td>
-      <td>Python · C++ · TypeScript · JavaScript · Java · C · SQL · PostgreSQL · Docker · Linux</td>
-    </tr>
-  </table>
-
+  <img src="assets/minecraft-advancements.svg" width="100%" alt="Minecraft Style Advancements & Honors" />
 </div>
 
 <br/>
 
-<img src="assets/hud-divider.svg" width="100%" alt="HUD Divider" />
+<img src="assets/door-divider.svg" width="100%" alt="Rolling Piston Door Divider" />
+
+## `05 // SERVER TELEMETRY & GRIND`
 
 <div align="center">
-
-## ◢◤ `05 // TELEMETRY & ACTIVITY` ◥◣
 
   <img src="assets/github-telemetry.svg" width="100%" alt="GitHub Telemetry HUD" />
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph-nine-delta.vercel.app/graph?username=hARSh2018-arch&bg_color=060913&color=00F0FF&line=38BDF8&point=818CF8&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph-nine-delta.vercel.app/graph?username=hARSh2018-arch&bg_color=060913&color=00F0FF&line=38BDF8&point=22C55E&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 
   <br/><br/>
 
@@ -309,34 +200,21 @@ graph TD
 
 </div>
 
-<img src="assets/hud-divider.svg" width="100%" alt="HUD Divider" />
-
-<div align="center">
-
-## ◢◤ `06 // HONORS & MILESTONES` ◥◣
-
-| Badge | Recognition | Institution / Context | Stage |
-| :---: | :--- | :--- | :---: |
-| 🏅 | **Ideal Student Award** | **SRM IST** — Top 1% Academic Standing (**9.67 / 10.0 CGPA**) & Technical Leadership | College |
-| 🥇 | **1st Place — Semiconductor Physics Competition** | **SRM IST** — Engineered automated smart traffic density controller with optical feedback | College |
-| ⚡ | **Adobe University Hackathon — Round 2** | Advanced through algorithmic problem-solving & system architecture rounds | 2026 |
-| 🤖 | **International Robotics Competition** | Represented **Maharishi Vidhya Mandir School** in autonomous robotics & sensor telemetry | School |
-
-</div>
+<br/>
 
 <img src="assets/hud-divider.svg" width="100%" alt="HUD Divider" />
 
 <div align="center">
 
-## ◢◤ `07 // UPLINK & CONNECT` ◥◣
+## `06 // UPLINK & CONNECT`
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-060913?style=for-the-badge&logo=linkedin&logoColor=00F0FF)](https://linkedin.com/in/harsh-singh-tomar-04aa08370)
 [![Email](https://img.shields.io/badge/EMAIL-ht3322@srmist.edu.in-060913?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:ht3322@srmist.edu.in)
 [![GitHub](https://img.shields.io/badge/GITHUB-hARSh2018--arch-060913?style=for-the-badge&logo=github&logoColor=818CF8)](https://github.com/hARSh2018-arch)
 [![LeetCode](https://img.shields.io/badge/LEETCODE-harshsinghtomar-060913?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/harshsinghtomar/)
-[![HackerRank](https://img.shields.io/badge/HACKERRANK-harshsinghtomar1-060913?style=for-the-badge&logo=hackerrank&logoColor=00EA64)](https://www.hackerrank.com/profile/harshsinghtomar1)
+[![HackerRank](https://img.shields.io/badge/HACKERRANK-harshsinghtomar1-060913?style=for-the-badge&logo=hackerrank&logoColor=22C55E)](https://www.hackerrank.com/profile/harshsinghtomar1)
 
-<br/>
+<br/><br/>
 
 <img src="assets/footer-banner.svg" width="100%" alt="Harsh Singh Tomar Footer Banner" />
 

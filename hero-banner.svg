@@ -1,64 +1,53 @@
-<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="880" height="290" viewBox="0 0 880 290" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Deep Obsidian Canvas & Radial Ambient Glows -->
-    <linearGradient id="bgBase" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgBase" x1="0" y1="0" x2="880" y2="290" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#040711"/>
-      <stop offset="55%" stop-color="#080E1E"/>
+      <stop offset="55%" stop-color="#081022"/>
       <stop offset="100%" stop-color="#050814"/>
     </linearGradient>
 
-    <radialGradient id="cyanAura" cx="78%" cy="50%" r="48%">
+    <radialGradient id="cyanAura" cx="80%" cy="50%" r="48%">
       <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.22"/>
-      <stop offset="45%" stop-color="#6366F1" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="leftAura" cx="15%" cy="30%" r="45%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    <radialGradient id="emeraldAura" cx="18%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="55%" stop-color="#E0F2FE"/>
+      <stop offset="60%" stop-color="#E0F2FE"/>
       <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
 
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00F0FF"/>
       <stop offset="50%" stop-color="#6366F1"/>
-      <stop offset="100%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22C55E"/>
     </linearGradient>
 
     <linearGradient id="scanSweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.09"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0.55"/>
     </linearGradient>
 
-    <!-- Blueprint Coordinate Grid Pattern -->
-    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
-      <circle cx="0" cy="0" r="1" fill="#38BDF8" fill-opacity="0.22"/>
+    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+      <rect x="-0.8" y="-0.8" width="1.6" height="1.6" fill="#38BDF8" fill-opacity="0.22"/>
     </pattern>
 
-    <!-- Glow Filters -->
     <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <filter id="softHalo" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -66,160 +55,145 @@
     </filter>
 
     <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="336" rx="16"/>
+      <rect x="2" y="2" width="876" height="286" rx="14"/>
     </clipPath>
   </defs>
 
-  <!-- Main Card Frame -->
   <g clip-path="url(#cardClip)">
-    <rect width="1200" height="340" fill="url(#bgBase)"/>
-    <rect width="1200" height="340" fill="url(#techGrid)"/>
-    <rect width="1200" height="340" fill="url(#cyanAura)"/>
-    <rect width="1200" height="340" fill="url(#leftAura)"/>
+    <rect width="880" height="290" fill="url(#bgBase)"/>
+    <rect width="880" height="290" fill="url(#techGrid)"/>
+    <rect width="880" height="290" fill="url(#cyanAura)"/>
+    <rect width="880" height="290" fill="url(#emeraldAura)"/>
 
-    <!-- Sweeping Scanner Beam -->
-    <rect x="-220" y="0" width="220" height="340" fill="url(#scanSweep)">
-      <animate attributeName="x" values="-220;1240" dur="7s" repeatCount="indefinite"/>
+    <!-- Sweeping Scanner -->
+    <rect x="-180" y="0" width="180" height="290" fill="url(#scanSweep)">
+      <animate attributeName="x" values="-180;920" dur="6.5s" repeatCount="indefinite"/>
     </rect>
-
-    <!-- Subtle Horizon Telemetry Line -->
-    <line x1="60" y1="274" x2="720" y2="274" stroke="#1E293B" stroke-width="1"/>
-    <line x1="60" y1="274" x2="260" y2="274" stroke="url(#accentGrad)" stroke-width="2">
-      <animate attributeName="x2" values="180;420;180" dur="5s" repeatCount="indefinite"/>
-    </line>
   </g>
 
-  <!-- Outer Precision Border -->
-  <rect x="2" y="2" width="1196" height="336" rx="16" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="876" height="286" rx="14" stroke="url(#borderGrad)" stroke-width="1.5"/>
 
-  <!-- HUD Corner Brackets -->
-  <g stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.85">
-    <path d="M 22 44 L 22 22 L 44 22"/>
-    <path d="M 1156 22 L 1178 22 L 1178 44"/>
-    <path d="M 22 296 L 22 318 L 44 318"/>
-    <path d="M 1156 318 L 1178 318 L 1178 296"/>
+  <!-- Corner HUD Brackets -->
+  <g stroke="#00F0FF" stroke-width="2" stroke-linecap="square" opacity="0.85">
+    <path d="M 18 36 L 18 18 L 36 18"/>
+    <path d="M 844 18 L 862 18 L 862 36"/>
+    <path d="M 18 254 L 18 272 L 36 272"/>
+    <path d="M 844 272 L 862 272 L 862 254"/>
   </g>
 
-  <!-- Top Telemetry Bar -->
-  <g transform="translate(60, 52)">
-    <rect x="0" y="0" width="338" height="28" rx="6" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="16" cy="14" r="4" fill="#00F0FF" filter="url(#cyanGlow)">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <text x="30" y="18" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', monospace" font-size="11.5" letter-spacing="1.4">
-      SYS.NODE // <tspan fill="#00F0FF" font-weight="700">hARSh2018-arch</tspan> · ONLINE
+  <!-- Top Status Bar + Pixel Creeper Badge -->
+  <g transform="translate(38, 30)">
+    <rect x="0" y="0" width="320" height="30" rx="6" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+    <!-- Mini Pixel Creeper Head (12x12) -->
+    <g transform="translate(10, 7)">
+      <rect x="0" y="0" width="16" height="16" rx="2" fill="#22C55E"/>
+      <rect x="3" y="4" width="3" height="3" fill="#040711"/>
+      <rect x="10" y="4" width="3" height="3" fill="#040711"/>
+      <rect x="6" y="7" width="4" height="3" fill="#040711"/>
+      <rect x="4" y="9" width="8" height="4" fill="#040711"/>
+      <rect x="6" y="11" width="4" height="2" fill="#22C55E"/>
+    </g>
+    <text x="34" y="19.5" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12.5" font-weight="600" letter-spacing="0.8">
+      PLAYER // <tspan fill="#00F0FF" font-weight="700">hARSh2018-arch</tspan> · ONLINE
     </text>
   </g>
 
-  <!-- Right Top Coordinates -->
-  <text x="1138" y="42" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" letter-spacing="1.5">
-    12.8230° N · 80.0444° E
+  <!-- Top Right World Coords -->
+  <text x="840" y="46" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" letter-spacing="1">
+    XYZ: 12.82° N · 80.04° E · OVERWORLD
   </text>
 
-  <!-- Primary Hero Title -->
-  <g transform="translate(60, 148)">
-    <text x="0" y="0" fill="url(#titleGrad)" font-family="'SF Pro Display', 'Segoe UI', 'Inter', system-ui, sans-serif" font-size="54" font-weight="800" letter-spacing="2.2">
+  <!-- Main Name & Broad Core Domains -->
+  <g transform="translate(38, 114)">
+    <text x="0" y="0" fill="url(#titleGrad)" font-family="'SF Pro Display', 'Segoe UI', 'Inter', system-ui, sans-serif" font-size="44" font-weight="800" letter-spacing="1.5">
       HARSH SINGH TOMAR
     </text>
 
-    <!-- Glowing Accent Rule -->
-    <rect x="0" y="18" width="110" height="3.5" rx="2" fill="url(#accentGrad)" filter="url(#cyanGlow)"/>
+    <rect x="0" y="14" width="120" height="4" rx="2" fill="url(#accentGrad)" filter="url(#cyanGlow)"/>
 
-    <!-- Role / Domain Subtitle -->
-    <text x="0" y="54" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', monospace" font-size="15" font-weight="500" letter-spacing="1.8">
-      AI &amp; MACHINE LEARNING  <tspan fill="#00F0FF">·</tspan>  QUANTUM COMPUTING  <tspan fill="#6366F1">·</tspan>  3D GRAPHICS
+    <text x="0" y="44" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="15.5" font-weight="600" letter-spacing="1">
+      AI &amp; ML  <tspan fill="#00F0FF">·</tspan>  QUANTUM COMPUTING  <tspan fill="#818CF8">·</tspan>  3D GRAPHICS  <tspan fill="#22C55E">·</tspan>  QUANT &amp; SEC
     </text>
   </g>
 
-  <!-- Bottom Metadata Pills -->
-  <g transform="translate(60, 232)" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="600">
-    <!-- Pill 1 -->
-    <rect x="0" y="0" width="218" height="30" rx="6" fill="#0B1324" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="14" y="19" fill="#38BDF8">SRM IST · B.TECH CSE '29</text>
+  <!-- Metadata Pills (Big & Readable) -->
+  <g transform="translate(38, 184)" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="218" height="32" rx="6" fill="#0B1324" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="14" y="21" fill="#38BDF8">SRM IST · CSE '29</text>
 
-    <!-- Pill 2 -->
-    <rect x="230" y="0" width="142" height="30" rx="6" fill="#0B1324" stroke="#312E81" stroke-width="1"/>
-    <text x="244" y="19" fill="#A5B4FC">CGPA 9.67 / 10</text>
+    <rect x="230" y="0" width="166" height="32" rx="6" fill="#0B1324" stroke="#312E81" stroke-width="1.2"/>
+    <text x="244" y="21" fill="#A5B4FC">CGPA 9.67 / 10</text>
 
-    <!-- Pill 3 -->
-    <rect x="384" y="0" width="252" height="30" rx="6" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
-    <text x="398" y="19" fill="#94A3B8">AI/ML · QUANTUM · QUANT &amp; SEC</text>
+    <rect x="408" y="0" width="174" height="32" rx="6" fill="#0B1324" stroke="#14532D" stroke-width="1.2"/>
+    <text x="422" y="21" fill="#4ADE80">LVL 29 · BUILDER</text>
   </g>
 
-  <!-- Bottom Status Footnote -->
-  <text x="60" y="302" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" letter-spacing="1.2">
-    &gt; BUILDING AI/ML SYSTEMS, QUANTUM COMPUTING LABS, 3D ENGINES &amp; QUANT TOOLS
-  </text>
-
-  <!-- Right Side: Animated Quantum Bloch-Sphere / Orbital HUD -->
-  <g transform="translate(970, 172)">
-    <!-- Outer Dashed Ring -->
-    <circle cx="0" cy="0" r="108" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="4 6">
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Secondary Cyan Arc Ring -->
-    <circle cx="0" cy="0" r="92" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.45" stroke-dasharray="64 28 18 28">
-      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="20s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Tilted Orbital Ellipses (Bloch Sphere Projection) -->
-    <g>
-      <ellipse cx="0" cy="0" rx="76" ry="26" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.65" transform="rotate(-24)">
-        <animateTransform attributeName="transform" type="rotate" from="-24 0 0" to="336 0 0" dur="14s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="0" cy="0" rx="76" ry="26" stroke="#818CF8" stroke-width="1.3" stroke-opacity="0.65" transform="rotate(32)">
-        <animateTransform attributeName="transform" type="rotate" from="32 0 0" to="-328 0 0" dur="18s" repeatCount="indefinite"/>
-      </ellipse>
+  <!-- Minecraft Style XP Bar (9.67 / 10.0) -->
+  <g transform="translate(38, 236)">
+    <text x="0" y="-6" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600">
+      XP PROGRESS · 9.67 / 10.0
+    </text>
+    <!-- 18 XP Segments -->
+    <rect x="0" y="2" width="544" height="12" rx="3" fill="#090F1D" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="3" y="4.5" width="518" height="7" rx="2" fill="#22C55E">
+      <animate attributeName="opacity" values="0.88;1;0.88" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Pixel Notch Lines -->
+    <g stroke="#040711" stroke-width="1.5" opacity="0.6">
+      <line x1="54" y1="2" x2="54" y2="14"/>
+      <line x1="108" y1="2" x2="108" y2="14"/>
+      <line x1="162" y1="2" x2="162" y2="14"/>
+      <line x1="216" y1="2" x2="216" y2="14"/>
+      <line x1="270" y1="2" x2="270" y2="14"/>
+      <line x1="324" y1="2" x2="324" y2="14"/>
+      <line x1="378" y1="2" x2="378" y2="14"/>
+      <line x1="432" y1="2" x2="432" y2="14"/>
+      <line x1="486" y1="2" x2="486" y2="14"/>
     </g>
-
-    <!-- Inner Sphere Meridian -->
-    <circle cx="0" cy="0" r="54" stroke="#6366F1" stroke-width="1" stroke-opacity="0.45" fill="#060D1E" fill-opacity="0.55"/>
-    <ellipse cx="0" cy="0" rx="54" ry="18" stroke="#00F0FF" stroke-width="0.9" stroke-opacity="0.4"/>
-    <line x1="0" y1="-64" x2="0" y2="64" stroke="#334155" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="-64" y1="0" x2="64" y2="0" stroke="#334155" stroke-width="1" stroke-dasharray="3 3"/>
-
-    <!-- State Vector Arrow -->
-    <g>
-      <animateTransform attributeName="transform" type="rotate" values="-28 0 0;22 0 0;-28 0 0" dur="6s" repeatCount="indefinite"/>
-      <line x1="0" y1="0" x2="36" y2="-38" stroke="#00F0FF" stroke-width="2.2" filter="url(#cyanGlow)"/>
-      <circle cx="36" cy="-38" r="4.5" fill="#F8FAFC" stroke="#00F0FF" stroke-width="2" filter="url(#cyanGlow)"/>
-    </g>
-
-    <!-- Pulsing Quantum Core -->
-    <circle cx="0" cy="0" r="8" fill="#00F0FF" fill-opacity="0.25" filter="url(#softHalo)">
-      <animate attributeName="r" values="6;11;6" dur="2.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="0" cy="0" r="4" fill="#00F0FF"/>
-
-    <!-- Orbiting Telemetry Nodes -->
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="10s" repeatCount="indefinite"/>
-      <circle cx="92" cy="0" r="3.2" fill="#00F0FF" filter="url(#cyanGlow)"/>
-    </g>
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="180 0 0" to="-180 0 0" dur="15s" repeatCount="indefinite"/>
-      <circle cx="108" cy="0" r="2.8" fill="#A855F7" filter="url(#cyanGlow)"/>
-    </g>
-
-    <!-- Axis Labels -->
-    <text x="0" y="-70" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10">|0⟩</text>
-    <text x="0" y="79" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10">|1⟩</text>
+    <text x="556" y="12.5" fill="#4ADE80" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="800">
+      96.7%
+    </text>
   </g>
 
-  <!-- Subtle Rising Cyber Particles -->
-  <g fill="#00F0FF" opacity="0.6">
-    <circle cx="780" cy="310" r="1.5">
-      <animate attributeName="cy" values="320;20" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.7;0" dur="8s" repeatCount="indefinite"/>
+  <!-- Right Side: Quantum Orbital HUD + Floating Pixel Diamond -->
+  <g transform="translate(744, 154)">
+    <circle cx="0" cy="0" r="88" stroke="#1E293B" stroke-width="1.3" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="30s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1110" cy="290" r="1.8" fill="#818CF8">
-      <animate attributeName="cy" values="320;30" dur="6.5s" begin="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.8;0" dur="6.5s" begin="1.5s" repeatCount="indefinite"/>
+    <circle cx="0" cy="0" r="74" stroke="#00F0FF" stroke-width="1.6" stroke-opacity="0.45" stroke-dasharray="48 20 14 20">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="860" cy="300" r="1.3">
-      <animate attributeName="cy" values="330;40" dur="9s" begin="3s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.6;0" dur="9s" begin="3s" repeatCount="indefinite"/>
-    </circle>
+    <ellipse cx="0" cy="0" rx="62" ry="22" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.65" transform="rotate(-24)">
+      <animateTransform attributeName="transform" type="rotate" from="-24 0 0" to="336 0 0" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="0" cy="0" rx="62" ry="22" stroke="#818CF8" stroke-width="1.3" stroke-opacity="0.65" transform="rotate(32)">
+      <animateTransform attributeName="transform" type="rotate" from="32 0 0" to="-328 0 0" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Pixel Diamond Core (Minecraft nod!) -->
+    <g transform="translate(-16, -16)">
+      <animateTransform attributeName="transform" type="translate" values="-16,-19;-16,-13;-16,-19" dur="3s" repeatCount="indefinite"/>
+      <rect x="8" y="2" width="16" height="4" fill="#67E8F9"/>
+      <rect x="4" y="6" width="24" height="4" fill="#22D3EE"/>
+      <rect x="2" y="10" width="28" height="6" fill="#06B6D4"/>
+      <rect x="4" y="16" width="24" height="4" fill="#0891B2"/>
+      <rect x="8" y="20" width="16" height="4" fill="#0E7490"/>
+      <rect x="12" y="24" width="8" height="4" fill="#155E75"/>
+      <!-- Shine Pixels -->
+      <rect x="10" y="6" width="6" height="4" fill="#ECFEFF"/>
+      <rect x="8" y="10" width="4" height="4" fill="#CFFAFE"/>
+    </g>
+
+    <!-- Orbiting Nodes -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="9s" repeatCount="indefinite"/>
+      <circle cx="74" cy="0" r="3.5" fill="#00F0FF" filter="url(#cyanGlow)"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="180 0 0" to="-180 0 0" dur="13s" repeatCount="indefinite"/>
+      <circle cx="88" cy="0" r="3.5" fill="#4ADE80" filter="url(#cyanGlow)"/>
+    </g>
+    <text x="0" y="-94" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">|0⟩</text>
+    <text x="0" y="104" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">|1⟩</text>
   </g>
 </svg>

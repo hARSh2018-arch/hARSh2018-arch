@@ -1,35 +1,26 @@
-<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="880" height="110" viewBox="0 0 880 110" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+    <linearGradient id="footerBg" x1="0" y1="0" x2="880" y2="110" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#040711"/>
       <stop offset="50%" stop-color="#091022"/>
       <stop offset="100%" stop-color="#040711"/>
     </linearGradient>
     <linearGradient id="waveLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#00F0FF" stop-opacity="0.7"/>
-      <stop offset="70%" stop-color="#6366F1" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00F0FF" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#6366F1" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="bottomGlow" cx="50%" cy="100%" r="55%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.16"/>
-      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#040711" stop-opacity="0"/>
-    </radialGradient>
   </defs>
 
-  <rect width="1200" height="120" rx="14" fill="url(#footerBg)" stroke="#1E293B" stroke-width="1"/>
-  <rect width="1200" height="120" rx="14" fill="url(#bottomGlow)"/>
+  <rect width="880" height="110" rx="12" fill="url(#footerBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <path d="M 0 86 Q 220 66 440 84 T 880 80" stroke="url(#waveLine)" stroke-width="1.8" fill="none" opacity="0.7"/>
+  <path d="M 0 94 Q 240 104 460 88 T 880 96" stroke="url(#waveLine)" stroke-width="1.1" fill="none" opacity="0.45"/>
 
-  <!-- Cyber Wave Curves -->
-  <path d="M 0 96 Q 300 72 600 94 T 1200 88" stroke="url(#waveLine)" stroke-width="1.5" fill="none" opacity="0.65"/>
-  <path d="M 0 104 Q 320 116 620 98 T 1200 106" stroke="url(#waveLine)" stroke-width="1" fill="none" opacity="0.4"/>
-
-  <!-- Signature Text -->
-  <text x="600" y="42" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13.5" font-weight="600" letter-spacing="2.2">
-    AI &amp; MACHINE LEARNING  ·  QUANTUM COMPUTING  ·  3D GRAPHICS  ·  QUANT &amp; SECURITY
+  <text x="440" y="42" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14.5" font-weight="700" letter-spacing="1.5">
+    AI &amp; ML  ·  QUANTUM COMPUTING  ·  3D GRAPHICS  ·  QUANT &amp; SECURITY
   </text>
-  <text x="600" y="66" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" letter-spacing="1.6">
+  <text x="440" y="66" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12.5" font-weight="600" letter-spacing="1.2">
     HARSH SINGH TOMAR  ·  SRM IST  ·  hARSh2018-arch
   </text>
 </svg>
