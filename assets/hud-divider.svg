@@ -1,0 +1,31 @@
+<svg width="1200" height="22" viewBox="0 0 1200 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.85"/>
+      <stop offset="80%" stop-color="#6366F1" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulsePacket" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="20" y1="11" x2="1180" y2="11" stroke="url(#railGrad)" stroke-width="1.5"/>
+
+  <!-- Gliding Light Pulse -->
+  <rect x="-120" y="10" width="120" height="2" rx="1" fill="url(#pulsePacket)">
+    <animate attributeName="x" values="-120;1220" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center Diamond Reticle -->
+  <g transform="translate(600, 11)">
+    <polygon points="0,-6 6,0 0,6 -6,0" fill="#050811" stroke="#00F0FF" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="2" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

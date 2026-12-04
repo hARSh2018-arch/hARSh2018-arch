@@ -1,0 +1,51 @@
+name: Update GitHub Telemetry SVG
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/generate_github_telemetry.py'
+      - '.github/workflows/update-github-telemetry.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate GitHub Telemetry SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_github_telemetry.py
+
+      - name: Commit and push updated telemetry SVG
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add assets/github-telemetry.svg
+          if git diff --staged --quiet; then
+            echo "No changes in github-telemetry.svg."
+          else
+            git commit -m "chore(telemetry): update GitHub telemetry HUD [skip ci]"
+            git push
+          fi
