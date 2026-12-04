@@ -20,8 +20,7 @@
 
 <br/>
 
-<details open>
-<summary><img src="assets/door-profile.svg" width="96%" alt="01 // PLAYER PROFILE" /></summary>
+<img src="assets/door-profile.svg" width="100%" alt="01 // PLAYER PROFILE" />
 
 <br/>
 
@@ -52,12 +51,7 @@ active_quests:
 
 <br/>
 
-</details>
-
-<br/>
-
-<details open>
-<summary><img src="assets/door-projects.svg" width="96%" alt="02 // FLAGSHIP BUILDS" /></summary>
+<img src="assets/door-projects.svg" width="100%" alt="02 // FLAGSHIP BUILDS" />
 
 <br/>
 
@@ -95,10 +89,7 @@ active_quests:
 
 <br/>
 
-<details>
-<summary><b>🚪 [ OPEN THE REDSTONE VAULT ] — More Shipped Apps &amp; R&amp;D Prototypes</b></summary>
-
-<br/>
+### `More Shipped Builds & R&D`
 
 | Project | Domain | Summary | Link |
 | :--- | :--- | :--- | :---: |
@@ -107,16 +98,9 @@ active_quests:
 | **KISAAN** | `Applied ML` | Bilingual soil classification, weather insights & crop recommendation concept for farmers | [Repo](https://github.com/hARSh2018-arch/KISAAN) |
 | **AQEE & SentinelCore** | `Quant & Security` | R&D concepts for threat-reactive L2 order-book execution and adaptive cryptographic auth | `R&D` |
 
-</details>
-
 <br/>
 
-</details>
-
-<br/>
-
-<details>
-<summary><img src="assets/door-skills.svg" width="96%" alt="03 // INVENTORY & SKILL TREE" /></summary>
+<img src="assets/door-skills.svg" width="100%" alt="03 // INVENTORY & SKILL TREE" />
 
 <br/>
 
@@ -170,12 +154,7 @@ graph TD
 
 <br/>
 
-</details>
-
-<br/>
-
-<details>
-<summary><img src="assets/door-advancements.svg" width="96%" alt="04 // ADVANCEMENTS" /></summary>
+<img src="assets/door-advancements.svg" width="100%" alt="04 // ADVANCEMENTS" />
 
 <br/>
 
@@ -185,12 +164,7 @@ graph TD
 
 <br/>
 
-</details>
-
-<br/>
-
-<details>
-<summary><img src="assets/door-telemetry.svg" width="96%" alt="05 // SERVER TELEMETRY & GRIND" /></summary>
+<img src="assets/door-telemetry.svg" width="100%" alt="05 // SERVER TELEMETRY & GRIND" />
 
 <br/>
 
@@ -215,10 +189,6 @@ graph TD
   <img src="https://raw.githubusercontent.com/hARSh2018-arch/hARSh2018-arch/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 
 </div>
-
-<br/>
-
-</details>
 
 <br/>
 
