@@ -40,7 +40,7 @@
     </g>
 
     <text x="0" y="202" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="11">
-      SYNCED 2026-12-04 · @hARSh2018-arch
+      SYNCED 2026-12-05 · @hARSh2018-arch
     </text>
   </g>
 
@@ -51,7 +51,7 @@
 
     <g transform="translate(0, 34)" clip-path="url(#langBarClip)">
       <rect x="0" y="0" width="256" height="10" fill="#1E293B"/>
-      <rect x="0.00" y="0" width="83.68" height="10" fill="#FACC15"/><rect x="83.68" y="0" width="62.78" height="10" fill="#38BDF8"/><rect x="146.45" y="0" width="44.98" height="10" fill="#FB923C"/><rect x="191.44" y="0" width="39.11" height="10" fill="#A855F7"/><rect x="230.55" y="0" width="19.97" height="10" fill="#00F0FF"/><rect x="250.52" y="0" width="4.35" height="10" fill="#F472B6"/>
+      <rect x="0.00" y="0" width="74.03" height="10" fill="#FACC15"/><rect x="74.03" y="0" width="70.15" height="10" fill="#38BDF8"/><rect x="144.17" y="0" width="40.81" height="10" fill="#A855F7"/><rect x="184.98" y="0" width="39.79" height="10" fill="#FB923C"/><rect x="224.77" y="0" width="23.98" height="10" fill="#00F0FF"/><rect x="248.75" y="0" width="4.23" height="10" fill="#F472B6"/>
     </g>
 
     <g transform="translate(0, 66)">
@@ -59,41 +59,41 @@
             <g transform="translate(0, 0)">
               <circle cx="5" cy="9" r="4" fill="#FACC15"/>
               <text x="15" y="13" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">JavaScript</text>
-              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">33%</text>
+              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">29%</text>
               <rect x="15" y="21" width="107" height="4" rx="2" fill="#1E293B"/>
-              <rect x="15" y="21" width="35.0" height="4" rx="2" fill="#FACC15" fill-opacity="0.9"/>
+              <rect x="15" y="21" width="30.9" height="4" rx="2" fill="#FACC15" fill-opacity="0.9"/>
             </g>
             
             <g transform="translate(132, 0)">
               <circle cx="5" cy="9" r="4" fill="#38BDF8"/>
               <text x="15" y="13" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">TypeScript</text>
-              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">25%</text>
+              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">27%</text>
               <rect x="15" y="21" width="107" height="4" rx="2" fill="#1E293B"/>
-              <rect x="15" y="21" width="26.2" height="4" rx="2" fill="#38BDF8" fill-opacity="0.9"/>
+              <rect x="15" y="21" width="29.3" height="4" rx="2" fill="#38BDF8" fill-opacity="0.9"/>
             </g>
             
             <g transform="translate(0, 40)">
-              <circle cx="5" cy="9" r="4" fill="#FB923C"/>
-              <text x="15" y="13" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">Java</text>
-              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">18%</text>
+              <circle cx="5" cy="9" r="4" fill="#A855F7"/>
+              <text x="15" y="13" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">CSS</text>
+              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">16%</text>
               <rect x="15" y="21" width="107" height="4" rx="2" fill="#1E293B"/>
-              <rect x="15" y="21" width="18.8" height="4" rx="2" fill="#FB923C" fill-opacity="0.9"/>
+              <rect x="15" y="21" width="17.1" height="4" rx="2" fill="#A855F7" fill-opacity="0.9"/>
             </g>
             
             <g transform="translate(132, 40)">
-              <circle cx="5" cy="9" r="4" fill="#A855F7"/>
-              <text x="15" y="13" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">CSS</text>
-              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">15%</text>
+              <circle cx="5" cy="9" r="4" fill="#FB923C"/>
+              <text x="15" y="13" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">Java</text>
+              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">16%</text>
               <rect x="15" y="21" width="107" height="4" rx="2" fill="#1E293B"/>
-              <rect x="15" y="21" width="16.3" height="4" rx="2" fill="#A855F7" fill-opacity="0.9"/>
+              <rect x="15" y="21" width="16.6" height="4" rx="2" fill="#FB923C" fill-opacity="0.9"/>
             </g>
             
             <g transform="translate(0, 80)">
               <circle cx="5" cy="9" r="4" fill="#00F0FF"/>
               <text x="15" y="13" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">Python</text>
-              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">8%</text>
+              <text x="122" y="13" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">9%</text>
               <rect x="15" y="21" width="107" height="4" rx="2" fill="#1E293B"/>
-              <rect x="15" y="21" width="8.3" height="4" rx="2" fill="#00F0FF" fill-opacity="0.9"/>
+              <rect x="15" y="21" width="10.0" height="4" rx="2" fill="#00F0FF" fill-opacity="0.9"/>
             </g>
             
             <g transform="translate(132, 80)">
